@@ -40,7 +40,7 @@ export default function TermsOfService() {
               Terms of Service
             </Heading>
             <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
-              Last updated: December 25, 2025
+              Last updated: December 12, 2026
             </p>
           </div>
         </Container>
@@ -118,6 +118,20 @@ export default function TermsOfService() {
             <p>
               For platform subscription fees, refunds may be provided at our discretion on a case-by-case basis.
             </p>
+          </Section>
+
+          <Section title="Organizer Payouts">
+            <p>
+              Ticket income collected through the Platform&apos;s payment gateway is paid out to the organizer&apos;s registered bank account on request:
+            </p>
+            <ul className="ml-6 list-disc space-y-2">
+              <li>Organizers request a payout from their earnings dashboard. Payouts are not sent automatically</li>
+              <li>An order becomes eligible for payout 3 days after its event ends</li>
+              <li>The platform fee is deducted from each payout as shown on the pricing page</li>
+              <li>Only payments collected through the Platform&apos;s payment gateway are paid out. Payments an organizer receives directly (for example manual bank transfers or cash) are not included</li>
+              <li>We review, approve and transfer each payout within 5 business days (Monday to Friday, excluding Malaysian public holidays) of the request</li>
+              <li>We may hold a payout while we verify the bank account, the payments or a refund dispute, and will tell the organizer why</li>
+            </ul>
           </Section>
 
           <Section title="Event Organizer Responsibilities">

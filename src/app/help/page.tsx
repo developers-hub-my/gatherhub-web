@@ -274,7 +274,7 @@ const faqSections = [
       {
         question: 'When do I receive payments?',
         answer:
-          'Payments are processed through our payment partners and typically deposited to your account within 3-5 business days after the transaction. You can view pending and completed payouts in your dashboard.',
+          'Request a payout from your earnings dashboard. Orders become eligible 3 days after the event ends, and we review, approve and transfer each payout to your bank account within 5 business days of your request. You can track pending and completed payouts in your dashboard.',
       },
       {
         question: 'What are the transaction fees?',
