@@ -2,6 +2,7 @@ import { Container } from '@/components/container'
 import { Footer } from '@/components/footer'
 import { Navbar } from '@/components/navbar'
 import { Heading, Subheading } from '@/components/text'
+import { operator } from '@/lib/company'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -14,14 +15,16 @@ export const metadata: Metadata = {
 }
 
 function Section({
+  id,
   title,
   children,
 }: {
+  id?: string
   title: string
   children: React.ReactNode
 }) {
   return (
-    <section className="mt-12">
+    <section id={id} className="mt-12">
       <h2 className="text-2xl font-semibold text-gray-950 dark:text-white">{title}</h2>
       <div className="mt-4 space-y-4 text-base/7 text-gray-600 dark:text-gray-400">{children}</div>
     </section>
@@ -51,6 +54,9 @@ export default function TermsOfService() {
           <Section title="Agreement to Terms">
             <p>
               By accessing or using GatherHub (&quot;the Platform&quot;), you agree to be bound by these Terms of Service (&quot;Terms&quot;). If you disagree with any part of these terms, you do not have permission to access the Platform.
+            </p>
+            <p>
+              GatherHub is operated by {operator}.
             </p>
           </Section>
 
@@ -111,7 +117,16 @@ export default function TermsOfService() {
             </ul>
           </Section>
 
-          <Section title="Refund Policy">
+          <Section id="ticket-delivery" title="Ticket Delivery">
+            <p>
+              E-tickets and their QR codes are emailed to the buyer as soon as payment succeeds. They are also available in the buyer&apos;s GatherHub account.
+            </p>
+            <p>
+              If you have not received your ticket within 24 hours of payment, please check your spam or junk folder first. If it is not there, contact support@devhub.my with your order number and we will resend it.
+            </p>
+          </Section>
+
+          <Section id="refund-policy" title="Refund Policy">
             <p>
               Refund policies are set by individual event organizers. GatherHub acts as a platform facilitating transactions between event organizers and participants. Refund requests should be directed to the event organizer.
             </p>
@@ -207,7 +222,7 @@ export default function TermsOfService() {
 
           <Section title="Governing Law">
             <p>
-              These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which GatherHub operates, without regard to its conflict of law provisions.
+              These Terms shall be governed by and construed in accordance with the laws of Malaysia, without regard to its conflict of law provisions.
             </p>
           </Section>
 
@@ -216,7 +231,7 @@ export default function TermsOfService() {
               If you have any questions about these Terms, please contact us:
             </p>
             <ul className="ml-6 list-disc space-y-2">
-              <li>Email: legal@gatherhub.app</li>
+              <li>Email: support@devhub.my</li>
               <li>Website: gatherhub.app/contact</li>
             </ul>
           </Section>

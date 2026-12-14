@@ -11,7 +11,7 @@ export type ContactFormState = {
 } | null
 
 const GENERIC_ERROR =
-  'Something went wrong while sending your message. Your details are still in the form — please try again, or email us directly at support@gatherhub.app.'
+  'Something went wrong while sending your message. Your details are still in the form — please try again, or email us directly at support@devhub.my.'
 
 export async function submitContactForm(
   _prevState: ContactFormState,

@@ -1,4 +1,5 @@
 import { PlusGrid, PlusGridItem, PlusGridRow } from '@/components/plus-grid'
+import { operator } from '@/lib/company'
 import { config } from '@/lib/config'
 import { Button } from './button'
 import { Container } from './container'
@@ -68,6 +69,7 @@ function Sitemap() {
           <SitemapLink href={`${config.docsUrl}/docs/event-day-guides`}>
             Event-day guides
           </SitemapLink>
+          <SitemapLink href="/about">About us</SitemapLink>
           <SitemapLink href="/contact">Contact</SitemapLink>
         </SitemapLinks>
       </div>
@@ -76,6 +78,8 @@ function Sitemap() {
         <SitemapLinks>
           <SitemapLink href="/privacy">Privacy policy</SitemapLink>
           <SitemapLink href="/terms">Terms of service</SitemapLink>
+          <SitemapLink href="/terms#refund-policy">Refund policy</SitemapLink>
+          <SitemapLink href="/terms#ticket-delivery">Ticket delivery</SitemapLink>
         </SitemapLinks>
       </div>
     </>
@@ -144,7 +148,7 @@ function SocialLinks() {
 function Copyright() {
   return (
     <div className="text-sm/6 text-gray-950 dark:text-white">
-      &copy; {new Date().getFullYear()} GatherHub.
+      &copy; {new Date().getFullYear()} GatherHub by {operator}
     </div>
   )
 }

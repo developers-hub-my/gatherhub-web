@@ -2,6 +2,7 @@ import { Container } from '@/components/container'
 import { Footer } from '@/components/footer'
 import { Navbar } from '@/components/navbar'
 import { Heading, Subheading } from '@/components/text'
+import { operator } from '@/lib/company'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -51,6 +52,9 @@ export default function PrivacyPolicy() {
           <Section title="Introduction">
             <p>
               GatherHub (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our platform.
+            </p>
+            <p>
+              GatherHub is operated by {operator}.
             </p>
             <p>
               Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the platform.
@@ -150,7 +154,7 @@ export default function PrivacyPolicy() {
               </li>
             </ul>
             <p className="mt-4">
-              To exercise these rights, please contact us at privacy@gatherhub.app.
+              To exercise these rights, please contact us at support@devhub.my.
             </p>
           </Section>
 
@@ -198,7 +202,7 @@ export default function PrivacyPolicy() {
               If you have any questions about this Privacy Policy, please contact us:
             </p>
             <ul className="ml-6 list-disc space-y-2">
-              <li>Email: privacy@gatherhub.app</li>
+              <li>Email: support@devhub.my</li>
               <li>Website: gatherhub.app/contact</li>
             </ul>
           </Section>

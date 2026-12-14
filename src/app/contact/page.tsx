@@ -6,8 +6,10 @@ import {
   ClockIcon,
   EnvelopeIcon,
   MapPinIcon,
+  PhoneIcon,
 } from '@heroicons/react/24/outline'
 import type { Metadata } from 'next'
+import { company } from '@/lib/company'
 import { ContactForm } from './contact-form'
 
 export const metadata: Metadata = {
@@ -44,14 +46,20 @@ function ContactInfo() {
     {
       icon: EnvelopeIcon,
       title: 'Email Support',
-      detail: 'support@gatherhub.app',
+      detail: 'support@devhub.my',
       description: 'For general inquiries and support questions.',
     },
     {
       icon: EnvelopeIcon,
       title: 'Sales Inquiries',
-      detail: 'sales@gatherhub.app',
+      detail: 'support@devhub.my',
       description: 'Interested in GatherHub for your organisation?',
+    },
+    {
+      icon: PhoneIcon,
+      title: 'Phone',
+      detail: company.phone,
+      description: 'Mon-Fri, during business hours.',
     },
     {
       icon: ClockIcon,
@@ -62,14 +70,14 @@ function ContactInfo() {
     {
       icon: MapPinIcon,
       title: 'Office',
-      detail: 'Remote-first company',
-      description: 'Our team works across multiple time zones.',
+      detail: company.address.join(', '),
+      description: `Operated by ${company.name} (${company.registration}).`,
     },
   ]
 
   return (
     <Container className="pb-24">
-      <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {contactMethods.map((method) => (
           <div
             key={method.title}
@@ -104,12 +112,12 @@ function FAQ() {
     {
       question: 'Do you offer phone support?',
       answer:
-        'Currently, our primary support channels are email and in-app messaging. This allows us to provide detailed, documented assistance and maintain a record of our conversations.',
+        `Yes. Call ${company.phone} during business hours (Mon-Fri). For account or order issues, email is still the fastest way to get a documented answer.`,
     },
     {
       question: 'Can I schedule a demo or consultation?',
       answer:
-        'Yes. Please contact sales@gatherhub.app with your availability and organisation details, and we will arrange a personalised demonstration of the platform.',
+        'Yes. Please contact support@devhub.my with your availability and organisation details, and we will arrange a personalised demonstration of the platform.',
     },
     {
       question: 'Where can I find technical documentation?',
