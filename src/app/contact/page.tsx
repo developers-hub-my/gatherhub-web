@@ -6,8 +6,10 @@ import {
   ClockIcon,
   EnvelopeIcon,
   MapPinIcon,
+  PhoneIcon,
 } from '@heroicons/react/24/outline'
 import type { Metadata } from 'next'
+import { company } from '@/lib/company'
 import { ContactForm } from './contact-form'
 
 export const metadata: Metadata = {
@@ -54,6 +56,12 @@ function ContactInfo() {
       description: 'Interested in GatherHub for your organisation?',
     },
     {
+      icon: PhoneIcon,
+      title: 'Phone',
+      detail: company.phone,
+      description: 'Mon-Fri, during business hours.',
+    },
+    {
       icon: ClockIcon,
       title: 'Response Time',
       detail: 'Within 24 hours',
@@ -62,14 +70,14 @@ function ContactInfo() {
     {
       icon: MapPinIcon,
       title: 'Office',
-      detail: 'Remote-first company',
-      description: 'Our team works across multiple time zones.',
+      detail: company.address.join(', '),
+      description: `Operated by ${company.name} (${company.registration}).`,
     },
   ]
 
   return (
     <Container className="pb-24">
-      <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {contactMethods.map((method) => (
           <div
             key={method.title}
@@ -104,7 +112,7 @@ function FAQ() {
     {
       question: 'Do you offer phone support?',
       answer:
-        'Currently, our primary support channels are email and in-app messaging. This allows us to provide detailed, documented assistance and maintain a record of our conversations.',
+        `Yes. Call ${company.phone} during business hours (Mon-Fri). For account or order issues, email is still the fastest way to get a documented answer.`,
     },
     {
       question: 'Can I schedule a demo or consultation?',

@@ -33,7 +33,7 @@ Prettier is configured with:
 ### Next.js App Structure
 
 - **App Router** with TypeScript
-- Routes: `/`, `/features`, `/pricing`, `/contact`, `/help`, `/privacy`, `/terms`
+- Routes: `/`, `/features`, `/pricing`, `/about`, `/contact`, `/help`, `/privacy`, `/terms`
 - Path alias: `@/*` maps to `src/*`
 
 ### Component Organization
