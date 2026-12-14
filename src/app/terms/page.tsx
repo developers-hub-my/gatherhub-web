@@ -122,7 +122,7 @@ export default function TermsOfService() {
               E-tickets and their QR codes are emailed to the buyer as soon as payment succeeds. They are also available in the buyer&apos;s GatherHub account.
             </p>
             <p>
-              If you have not received your ticket within 24 hours of payment, please check your spam or junk folder first. If it is not there, contact support@gatherhub.app with your order number and we will resend it.
+              If you have not received your ticket within 24 hours of payment, please check your spam or junk folder first. If it is not there, contact support@devhub.my with your order number and we will resend it.
             </p>
           </Section>
 

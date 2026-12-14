@@ -46,7 +46,7 @@ function ContactInfo() {
     {
       icon: EnvelopeIcon,
       title: 'Email Support',
-      detail: 'support@gatherhub.app',
+      detail: 'support@devhub.my',
       description: 'For general inquiries and support questions.',
     },
     {

@@ -269,7 +269,7 @@ export function ContactForm() {
               about GatherHub. They are stored in our customer records (and
               merged with any earlier enquiry from the same email or phone),
               never sold, and you can ask us to update or delete them at any
-              time via support@gatherhub.app.
+              time via support@devhub.my.
             </p>
 
             <div>
