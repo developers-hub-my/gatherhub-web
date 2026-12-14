@@ -154,7 +154,7 @@ export default function PrivacyPolicy() {
               </li>
             </ul>
             <p className="mt-4">
-              To exercise these rights, please contact us at privacy@gatherhub.app.
+              To exercise these rights, please contact us at support@devhub.my.
             </p>
           </Section>
 
@@ -202,7 +202,7 @@ export default function PrivacyPolicy() {
               If you have any questions about this Privacy Policy, please contact us:
             </p>
             <ul className="ml-6 list-disc space-y-2">
-              <li>Email: privacy@gatherhub.app</li>
+              <li>Email: support@devhub.my</li>
               <li>Website: gatherhub.app/contact</li>
             </ul>
           </Section>

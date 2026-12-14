@@ -31,7 +31,7 @@ export async function sendContactEmail(data: ContactEmailData): Promise<void> {
   }
 
   const recipient =
-    process.env.CONTACT_FORM_RECIPIENT || 'support@gatherhub.app'
+    process.env.CONTACT_FORM_RECIPIENT || 'support@devhub.my'
   const sender = process.env.CONTACT_FORM_SENDER || 'noreply@gatherhub.app'
 
   const fullName = escapeHtml(`${data.firstName} ${data.lastName}`)

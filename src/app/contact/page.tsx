@@ -52,7 +52,7 @@ function ContactInfo() {
     {
       icon: EnvelopeIcon,
       title: 'Sales Inquiries',
-      detail: 'sales@gatherhub.app',
+      detail: 'support@devhub.my',
       description: 'Interested in GatherHub for your organisation?',
     },
     {
@@ -117,7 +117,7 @@ function FAQ() {
     {
       question: 'Can I schedule a demo or consultation?',
       answer:
-        'Yes. Please contact sales@gatherhub.app with your availability and organisation details, and we will arrange a personalised demonstration of the platform.',
+        'Yes. Please contact support@devhub.my with your availability and organisation details, and we will arrange a personalised demonstration of the platform.',
     },
     {
       question: 'Where can I find technical documentation?',

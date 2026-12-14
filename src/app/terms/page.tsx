@@ -231,7 +231,7 @@ export default function TermsOfService() {
               If you have any questions about these Terms, please contact us:
             </p>
             <ul className="ml-6 list-disc space-y-2">
-              <li>Email: legal@gatherhub.app</li>
+              <li>Email: support@devhub.my</li>
               <li>Website: gatherhub.app/contact</li>
             </ul>
           </Section>
